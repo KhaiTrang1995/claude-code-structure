@@ -5,6 +5,7 @@ node_modules/
 .env
 .env.*
 !.env.example
+.npmrc
 CLAUDE.local.md
 .claude/settings.local.json
 
